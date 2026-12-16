@@ -47,3 +47,7 @@ More specific examples related to orders for each DEX can be found under the fol
 
 - [Minswap](./src/minswap/README.md)
 - [Sundaeswap](./src/sundaeswap/README.md)
+
+## Author
+
+[Willi Wolff](https://williwolff.com)
